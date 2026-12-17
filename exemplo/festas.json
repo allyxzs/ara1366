@@ -1,0 +1,145 @@
+{
+  "month": 6,
+  "days": 7,
+  "interests": [
+    "music",
+    "food"
+  ],
+  "festivals": [
+    {
+      "name": "São João do Vale",
+      "city": "Vale do Milho",
+      "region": "Nordeste",
+      "month": 6,
+      "day": 23,
+      "duration_days": 3,
+      "tags": [
+        "music",
+        "food",
+        "dance"
+      ],
+      "appeal": 9,
+      "cost": 420,
+      "story": {
+        "en": "Bonfires light the square and quadrilha dancers trade verses until dawn.",
+        "pt": "Fogueiras acendem a praça e as quadrilhas trocam versos até o amanhecer.",
+        "es": "Las hogueras iluminan la plaza y las cuadrillas intercambian versos hasta el amanecer."
+      }
+    },
+    {
+      "name": "Festa do Divino da Serra",
+      "city": "Serra Clara",
+      "region": "Centro-Oeste",
+      "month": 6,
+      "day": 7,
+      "duration_days": 2,
+      "tags": [
+        "faith",
+        "food"
+      ],
+      "appeal": 8,
+      "cost": 260,
+      "story": {
+        "en": "The flag visits every house in town before the great shared lunch.",
+        "pt": "A bandeira visita cada casa da cidade antes do grande almoço partilhado.",
+        "es": "La bandera visita cada casa del pueblo antes del gran almuerzo compartido."
+      }
+    },
+    {
+      "name": "Boi da Lagoa",
+      "city": "Lagoa Serena",
+      "region": "Maranhão",
+      "month": 6,
+      "day": 27,
+      "duration_days": 2,
+      "tags": [
+        "music",
+        "dance",
+        "theater"
+      ],
+      "appeal": 9,
+      "cost": 380,
+      "story": {
+        "en": "The embroidered ox dies and rises again to the beat of matracas by the lagoon.",
+        "pt": "O boi bordado morre e ressuscita ao som das matracas à beira da lagoa.",
+        "es": "El buey bordado muere y resucita al ritmo de las matracas junto a la laguna."
+      }
+    },
+    {
+      "name": "Congada do Rio Manso",
+      "city": "Rio Manso",
+      "region": "Minas Gerais",
+      "month": 5,
+      "day": 18,
+      "duration_days": 2,
+      "tags": [
+        "faith",
+        "music"
+      ],
+      "appeal": 8,
+      "cost": 240,
+      "story": {
+        "en": "Kings and queens crowned in procession keep a centuries-old promise.",
+        "pt": "Reis e rainhas coroados em procissão mantêm uma promessa de séculos.",
+        "es": "Reyes y reinas coronados en procesión mantienen una promesa de siglos."
+      }
+    },
+    {
+      "name": "Maracatu do Porto",
+      "city": "Porto das Jangadas",
+      "region": "Pernambuco",
+      "month": 7,
+      "day": 12,
+      "duration_days": 1,
+      "tags": [
+        "music",
+        "dance"
+      ],
+      "appeal": 7,
+      "cost": 180,
+      "story": {
+        "en": "Alfaia drums roll through the old port streets in a cortege of color.",
+        "pt": "Tambores alfaia ecoam pelas ruas do porto antigo num cortejo de cores.",
+        "es": "Los tambores alfaia resuenan por las calles del puerto antiguo en un cortejo de colores."
+      }
+    },
+    {
+      "name": "Festa da Colheita do Café",
+      "city": "Alto Cafezal",
+      "region": "Sudeste",
+      "month": 6,
+      "day": 14,
+      "duration_days": 2,
+      "tags": [
+        "food",
+        "crafts"
+      ],
+      "appeal": 6,
+      "cost": 200,
+      "story": {
+        "en": "Roasters open their yards and the harvest is blessed with coffee-flower garlands.",
+        "pt": "Torrefações abrem seus terreiros e a colheita é abençoada com grinaldas de flor de café.",
+        "es": "Los tostaderos abren sus patios y la cosecha se bendice con guirnaldas de flor de café."
+      }
+    },
+    {
+      "name": "Cavalhada das Palmas",
+      "city": "Palmas do Campo",
+      "region": "Goiás",
+      "month": 6,
+      "day": 10,
+      "duration_days": 2,
+      "tags": [
+        "theater",
+        "faith"
+      ],
+      "appeal": 7,
+      "cost": 300,
+      "story": {
+        "en": "Masked knights reenact medieval battles in the town arena.",
+        "pt": "Cavaleiros mascarados reencenam batalhas medievais na arena da cidade.",
+        "es": "Caballeros enmascarados recrean batallas medievales en la arena del pueblo."
+      }
+    }
+  ]
+}
